@@ -1,0 +1,219 @@
+accountId: "2e87b8e4-d1de-4397-aee8-8924da003e0a"
+externalNumericId: -3484330434205553423
+externalId: "83cab747-f45a-421a-a8f9-a0ff40f22da8"
+name: "Purchase Orders"
+root: true
+externalLabel: "MMSPOrder"
+collectionExternalLabel: "MMSPOrders"
+externalName: "MMSPOrder"
+sourceSummaryTemplate: "Number: {PONumber} {CreditorID} ${TotalCost} - {Notes}"
+longName: "Create new PO"
+metaData {
+  dataId: 2
+  key: "MMSDevice"
+}
+settings {
+  advancedOptionsAllowed: false
+  autoDeleteReply: false
+  replyAllowed: false
+  resendAllowed: true
+  encryptionType: "None"
+  captureLocation: false
+  showCardsAsTabs: true
+  useLastKnownPositionForLocation: false
+  autoReply: false
+}
+formCards {
+  name: "Purchase Order"
+  root: true
+  externalId: 1
+  showSendCommand: true
+  textFields {
+    label: "Order Number"
+    externalLabel: "PONumber"
+    externalId: 1
+    dataId: 3
+    isRequired: false
+    order: 0
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: HAS_VALUE
+        dataId: 3
+        valueType: STRING
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Total Cost"
+    externalLabel: "TotalCost"
+    externalId: 8
+    dataId: 10
+    isRequired: true
+    order: 5
+    maxSize: 24
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Notes"
+    externalLabel: "Notes"
+    externalId: 10
+    dataId: 12
+    isRequired: true
+    order: 7
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  separatorFields {
+    label: "-----"
+    externalId: 3
+    order: 1
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: HAS_VALUE
+        dataId: 3
+        valueType: STRING
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "-----"
+    externalId: 5
+    order: 3
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "-----"
+    externalId: 7
+    order: 6
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  listFields {
+    label: "Supplier"
+    externalLabel: "CreditorID"
+    externalId: 4
+    dataId: 6
+    isRequired: true
+    order: 2
+    listId: "1d327962-9fd3-4b46-b67f-a771b4c37dd6"
+    numericListId: 7948283490646714594
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Job Number"
+    externalLabel: "JobID"
+    externalId: 6
+    dataId: 8
+    isRequired: true
+    order: 4
+    listId: "b22584b0-7d26-408c-8d77-530121f75fc8"
+    numericListId: 7460855965777907432
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  showSaveDraftCommand: false
+  order: 0
+}
+summaryTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: "Number: "
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 3
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: " "
+  }
+  part {
+    type: DATA
+    order: 3
+    dataId: 6
+  }
+  part {
+    type: STRING
+    order: 4
+    stringPart: " $"
+  }
+  part {
+    type: DATA
+    order: 5
+    dataId: 10
+  }
+  part {
+    type: STRING
+    order: 6
+    stringPart: " - "
+  }
+  part {
+    type: DATA
+    order: 7
+    dataId: 12
+  }
+  part {
+    type: STRING
+    order: 8
+    stringPart: ""
+  }
+}
+titleTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: "No. "
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 3
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: ""
+  }
+}
+sourceTitleTemplate: "No. {PONumber}"
+defaultData {
+  dataId: 2
+  value: "{Message.MobileDevice}"
+  type: STANDARD
+}
+cardId: 1
+dataId: 13
+fieldId: 11

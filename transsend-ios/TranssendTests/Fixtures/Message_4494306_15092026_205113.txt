@@ -1,0 +1,432 @@
+externalId: "688c7f40-afd0-4e07-aa2c-881a56e929bc"
+sendFromDeviceDateTime: 1789502283365
+latitude: -41.0820037
+longitude: 174.8653354
+data {
+  items {
+    id: 127
+    key: "metaData10"
+    value {
+      type: STRING
+      stringValue: "{Message.Model}"
+    }
+  }
+  items {
+    id: 128
+    key: "SelectedPlantItemModel"
+    value {
+      type: STRING
+      stringValue: "Excav20"
+    }
+  }
+  items {
+    id: 125
+    key: "GPSLong"
+    value {
+      type: STRING
+      stringValue: "{Message.Longitude}"
+    }
+  }
+  items {
+    id: 124
+    key: "GPSLat"
+    value {
+      type: STRING
+      stringValue: "{Message.Latitude}"
+    }
+  }
+  items {
+    id: 59
+    key: "QuickHitch"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 122
+    key: "Source"
+    value {
+      type: STRING
+      stringValue: "MMS"
+    }
+  }
+  items {
+    id: 55
+    key: "AutoGreaseGreased"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 115
+    key: "YCMaintItem3Type"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 51
+    key: "HydraulicOilOK"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 114
+    key: "YCMaintItem2Type"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 50
+    key: "HydraulicOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 113
+    key: "YCMaintItemType"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 112
+    key: "YCMaintItem3Priority"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 238
+    key: "FaultWarning"
+    value {
+      type: STRING
+      stringValue: "IF YOU FIND ANY FAULTS CONTACT YOUR SUPERVISOR BEFORE OPERATING THIS EQUIPMENT."
+    }
+  }
+  items {
+    id: 111
+    key: "YCMaintItem2Priority"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 110
+    key: "YCMaintItemPriority"
+    value {
+      type: STRING
+      stringValue: "unalloc"
+    }
+  }
+  items {
+    id: 44
+    key: "TransmissionOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 232
+    key: "BlueCardWarning"
+    value {
+      type: STRING
+      stringValue: "DO NOT USE THIS EQUIPMENT. Contact your Supervisor to be Blue Carded."
+    }
+  }
+  items {
+    id: 168
+    key: "AdBlueOK"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "NA"
+    }
+  }
+  items {
+    id: 229
+    key: "CorrectPPEList"
+    value {
+      type: STRING
+      stringValue: "Safety Glasses, Hard Hat with full face visor, Ear Muffs, Chaps, Gloves, Steel Cap Boots, Dust Mask or respirator (if required)."
+    }
+  }
+  items {
+    id: 36
+    key: "RadiatorOK"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 35
+    key: "RadiatorAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 98
+    key: "JobZone"
+    value {
+      type: STRING
+      stringValue: "1196"
+    }
+  }
+  items {
+    id: 161
+    key: "TracksSprocketsRollers"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 33
+    key: "EngineOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 28
+    key: "PlantCode"
+    value {
+      type: INT
+      intValue: 11769
+    }
+  }
+  items {
+    id: 90
+    key: "GPSCallibration"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 217
+    key: "ViewJobSchedule"
+    value {
+      type: STRING
+      stringValue: "Y"
+    }
+  }
+  items {
+    id: 216
+    key: "ViewJobZone"
+    value {
+      type: STRING
+      stringValue: "Y"
+    }
+  }
+  items {
+    id: 88
+    key: "MirrorsWindowCamera"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 151
+    key: "Driver"
+    value {
+      type: STRING
+      stringValue: "BHartle"
+    }
+  }
+  items {
+    id: 214
+    key: "ViewJobScheduleSitewide"
+    value {
+      type: STRING
+      stringValue: "false"
+    }
+  }
+  items {
+    id: 213
+    key: "ViewJobZoneSitewide"
+    value {
+      type: STRING
+      stringValue: "false"
+    }
+  }
+  items {
+    id: 86
+    key: "Gauges"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 148
+    key: "RearBrakeOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 84
+    key: "SafetySystems"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 145
+    key: "RearTransmissionOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 206
+    key: "JobSchedule"
+    value {
+      type: INT
+      intValue: 4717
+    }
+  }
+  items {
+    id: 142
+    key: "RearRadiatorAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 13
+    key: "MeterStart"
+    value {
+      type: STRING
+      stringValue: "1127"
+    }
+  }
+  items {
+    id: 139
+    key: "RearEngineOilAdded"
+    value {
+      type: STRING
+      stringValue: "0"
+    }
+  }
+  items {
+    id: 202
+    key: "JobNo1"
+    value {
+      type: STRING
+      stringValue: "26001:  Plimmerton SP2"
+    }
+  }
+  items {
+    id: 74
+    key: "FireExtFirstAid"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 137
+    key: "EngineOilOK"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 326
+    key: "prestartMss"
+    value {
+      type: STRING
+      stringValue: "Prestart attachment NOW to log maintenance issue(s)"
+    }
+  }
+  items {
+    id: 72
+    key: "LightsHazards"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 199
+    key: "safetychecksonthismachinehavealreadybedonetoday"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "NO"
+    }
+  }
+  items {
+    id: 70
+    key: "HydraulicHoses"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Ok"
+    }
+  }
+  items {
+    id: 68
+    key: "ChainsStropsTaggedOnboard"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "Yes"
+    }
+  }
+  items {
+    id: 3
+    key: "JobNo"
+    value {
+      type: INT
+      intValue: 79577
+    }
+  }
+  items {
+    id: 66
+    key: "GroundEngagingTools"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+  items {
+    id: 1
+    key: "U_Date"
+    value {
+      type: DATE
+      longValue: 1789501980000
+    }
+  }
+  items {
+    id: 64
+    key: "PaintPanelDamage"
+    value {
+      type: STRING_ARRAY
+      stringArrayValue: "OK"
+    }
+  }
+}
+wasResent: false
+numericTemplateId: 4123844920929915739

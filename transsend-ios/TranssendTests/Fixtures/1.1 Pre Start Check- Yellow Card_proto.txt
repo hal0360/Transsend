@@ -1,0 +1,8542 @@
+accountId: "9971588e-46a0-4157-a862-03bb8f292ddc"
+externalNumericId: 4123844920929915739
+externalId: "159897ad-34a9-4d27-8483-595257875ec2"
+name: "1.1 Pre Start Check- Yellow Card"
+root: true
+externalLabel: "MMSYellowCard"
+collectionExternalLabel: "MMSYellowCards"
+externalName: "MMSYellowCards"
+sourceSummaryTemplate: "Inspection Template {PlantCode}"
+metaData {
+  dataId: 124
+  key: "GPSLat"
+}
+metaData {
+  dataId: 125
+  key: "GPSLong"
+}
+metaData {
+  dataId: 202
+  key: "JobNo1"
+}
+metaData {
+  dataId: 127
+  key: "metaData10"
+}
+metaData {
+  dataId: 128
+  key: "SelectedPlantItemModel"
+}
+metaData {
+  dataId: 122
+  key: "Source"
+}
+metaData {
+  dataId: 217
+  key: "ViewJobSchedule"
+}
+metaData {
+  dataId: 214
+  key: "ViewJobScheduleSitewide"
+}
+metaData {
+  dataId: 216
+  key: "ViewJobZone"
+}
+metaData {
+  dataId: 213
+  key: "ViewJobZoneSitewide"
+}
+metaData {
+  dataId: 111
+  key: "YCMaintItem2Priority"
+}
+metaData {
+  dataId: 114
+  key: "YCMaintItem2Type"
+}
+metaData {
+  dataId: 112
+  key: "YCMaintItem3Priority"
+}
+metaData {
+  dataId: 115
+  key: "YCMaintItem3Type"
+}
+metaData {
+  dataId: 110
+  key: "YCMaintItemPriority"
+}
+metaData {
+  dataId: 113
+  key: "YCMaintItemType"
+}
+settings {
+  advancedOptionsAllowed: true
+  autoDeleteReply: false
+  replyAllowed: false
+  resendAllowed: true
+  encryptionType: "None"
+  captureLocation: true
+  showCardsAsTabs: true
+  useLastKnownPositionForLocation: true
+  autoReply: false
+}
+formCards {
+  name: "Machine/Operator Details"
+  root: true
+  externalId: 1
+  showSendCommand: true
+  textFields {
+    label: "Hour/Odo Meter Reading (use 0 if No Meter)"
+    externalLabel: "MeterStart"
+    externalId: 13
+    dataId: 13
+    isRequired: true
+    order: 13
+    maxSize: 24
+    constraint: NUMERIC
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Hubbo Reading"
+    externalLabel: "HubboReading"
+    externalId: 16
+    dataId: 16
+    isRequired: true
+    order: 14
+    maxSize: 24
+    constraint: NUMERIC
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "HT Hour Clock (Macks Only)"
+    externalLabel: "HThourclock"
+    externalId: 179
+    dataId: 201
+    isRequired: false
+    order: 15
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Operator"
+    externalLabel: "Driver"
+    externalId: 132
+    dataId: 151
+    isRequired: false
+    order: 18
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 122
+        valueType: STRING
+        stringValue: "MMS"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Has a pre-start check already been completed on this machine today?"
+    externalLabel: "safetychecksonthismachinehavealreadybedonetoday"
+    externalId: 177
+    dataId: 199
+    isRequired: false
+    order: 0
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    sourceDataValues: "YES,NO"
+    dataValues: "YES"
+    dataValues: "NO"
+    validationType: ALWAYS
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  dateFields {
+    label: "DATE"
+    externalLabel: "U_Date"
+    externalId: 1
+    dataId: 1
+    isRequired: false
+    order: 1
+    dateType: DATE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    defaultToCurrentTime: true
+    showLabel: true
+    style: DEFAULT
+  }
+  separatorFields {
+    label: "separator"
+    externalId: 166
+    order: 2
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "separator1"
+    externalId: 167
+    order: 4
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "separator5"
+    externalId: 170
+    order: 6
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "separator2"
+    externalId: 168
+    order: 8
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "Separator"
+    externalId: 178
+    order: 10
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "Separator mno"
+    externalId: 181
+    order: 12
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "separator4"
+    externalId: 169
+    order: 17
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  listFields {
+    label: "Plant"
+    externalLabel: "PlantCode"
+    externalId: 28
+    dataId: 28
+    isRequired: true
+    order: 3
+    listId: "abae700f-2cf2-4382-aeab-905e23091ab0"
+    numericListId: 2868545794340268145
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Attachment"
+    externalLabel: "Attachment"
+    externalId: 171
+    dataId: 193
+    isRequired: false
+    order: 5
+    listId: "abae700f-2cf2-4382-aeab-905e23091ab0"
+    numericListId: 2868545794340268145
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Job                     "
+    externalLabel: "JobNo"
+    externalId: 3
+    dataId: 3
+    isRequired: true
+    order: 7
+    listId: "a3e20caf-2f26-4ebf-8c4d-3059566749ae"
+    numericListId: -3169211966950044382
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Job Zone"
+    externalLabel: "JobZone"
+    externalId: 96
+    dataId: 98
+    isRequired: true
+    order: 9
+    listId: "005b795f-3b30-4eca-9dae-6d9aceb3083b"
+    numericListId: -5062420799465940663
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 216
+        valueType: STRING
+        stringValue: "Y"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+    initialFilterTemplate {
+      part {
+        type: STRING
+        order: 0
+        stringPart: ""
+      }
+      part {
+        type: DATA_ARRAY
+        order: 1
+        dataIds: 3
+        dataIds: 3
+      }
+      part {
+        type: STRING
+        order: 2
+        stringPart: ""
+      }
+    }
+    sourceInitialFilterTemplate: "{JobNo.JobDescription}"
+  }
+  listFields {
+    label: "Job Schedule"
+    externalLabel: "JobSchedule"
+    externalId: 183
+    dataId: 206
+    isRequired: true
+    order: 11
+    listId: "cc597521-66b8-4dd7-bac7-52ef33804106"
+    numericListId: -8006184999575834673
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 217
+        valueType: STRING
+        stringValue: "Y"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+    initialFilterTemplate {
+      part {
+        type: STRING
+        order: 0
+        stringPart: ""
+      }
+      part {
+        type: DATA_ARRAY
+        order: 1
+        dataIds: 3
+        dataIds: 3
+      }
+      part {
+        type: STRING
+        order: 2
+        stringPart: "-"
+      }
+      part {
+        type: DATA_ARRAY
+        order: 3
+        dataIds: 98
+        dataIds: 3
+      }
+      part {
+        type: STRING
+        order: 4
+        stringPart: ""
+      }
+    }
+    sourceInitialFilterTemplate: "{JobNo.JobDescription}-{JobZone.ProjectZone}"
+  }
+  linkCommands {
+    label: "Oils/Fluids"
+    order: 0
+    type: CARD
+    dataId: 116
+    cardId: 2
+    validateCurrentCard: false
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 199
+        valueType: INT_LIST
+        intListValue: 0
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    showAsButton: false
+  }
+  linkCommands {
+    label: "Safety Checks"
+    order: 1
+    type: CARD
+    dataId: 117
+    cardId: 3
+    validateCurrentCard: false
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 199
+        valueType: INT_LIST
+        intListValue: 0
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    showAsButton: false
+  }
+  linkCommands {
+    label: "Maint Issues/Comments"
+    order: 2
+    type: CARD
+    dataId: 123
+    cardId: 5
+    validateCurrentCard: false
+    showAsButton: false
+  }
+  showSaveDraftCommand: true
+  order: 0
+}
+formCards {
+  name: "Oils/Fluids"
+  root: false
+  externalId: 2
+  showSendCommand: true
+  textFields {
+    label: "Engine Oil Added (l)"
+    externalLabel: "EngineOilAdded"
+    externalId: 33
+    dataId: 33
+    isRequired: true
+    order: 3
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 137
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webDefault: "0"
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Radiator Fluid Added (l)"
+    externalLabel: "RadiatorAdded"
+    externalId: 35
+    dataId: 35
+    isRequired: true
+    order: 6
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 36
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Trans Oil added (l)"
+    externalLabel: "TransmissionOilAdded"
+    externalId: 44
+    dataId: 44
+    isRequired: true
+    order: 9
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 45
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Rear Engine Oil Added (l)"
+    externalLabel: "RearEngineOilAdded"
+    externalId: 120
+    dataId: 139
+    isRequired: true
+    order: 15
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 32
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Rear Radiator Fluid Added (l)"
+    externalLabel: "RearRadiatorAdded"
+    externalId: 123
+    dataId: 142
+    isRequired: true
+    order: 18
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 140
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Rear Trans Oil Added (l)"
+    externalLabel: "RearTransmissionOilAdded"
+    externalId: 126
+    dataId: 145
+    isRequired: true
+    order: 21
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 143
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Rear Brake Oil (l)"
+    externalLabel: "RearBrakeOilAdded"
+    externalId: 129
+    dataId: 148
+    isRequired: true
+    order: 24
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 146
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Hydraulic Oil (l)"
+    externalLabel: "HydraulicOilAdded"
+    externalId: 50
+    dataId: 50
+    isRequired: true
+    order: 27
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 51
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "Ad Blue Added (l)"
+    externalLabel: "AdBlueAdded"
+    externalId: 148
+    dataId: 170
+    isRequired: true
+    order: 30
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 168
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Transfer Box Oil Added (l)"
+    externalLabel: "TransferBoxOilAdded"
+    externalId: 151
+    dataId: 173
+    isRequired: true
+    order: 33
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 171
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Hydraulic Steering Oil Added (l)`"
+    externalLabel: "HydraulicSteeringOilAddedl"
+    externalId: 154
+    dataId: 176
+    isRequired: true
+    order: 36
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 174
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Separator Oil Added (l)"
+    externalLabel: "SeparatorOilAdded"
+    externalId: 174
+    dataId: 196
+    isRequired: true
+    order: 41
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 194
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Brake Resevoir Added (l)"
+    externalLabel: "BrakeResOilAdded"
+    externalId: 187
+    dataId: 212
+    isRequired: true
+    order: 43
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 211
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Equalizer Bar / Centre Beam Added (I)"
+    externalLabel: "equalizerBarCentreBeamAddedI"
+    externalId: 235
+    dataId: 265
+    isRequired: true
+    order: 47
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 262
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Compressor Oil Added"
+    externalLabel: "compressoroiladded"
+    externalId: 251
+    dataId: 281
+    isRequired: true
+    order: 51
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 280
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webDefault: "0"
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Differential Oil (637K & 627H) Added"
+    externalLabel: "DifferentialOilAdded"
+    externalId: 253
+    dataId: 283
+    isRequired: true
+    order: 53
+    maxSize: 3
+    constraint: DECIMAL
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 282
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Engine Oil"
+    externalLabel: "EngineOilOK"
+    externalId: 118
+    dataId: 137
+    isRequired: true
+    order: 1
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Radiator"
+    externalLabel: "RadiatorOK"
+    externalId: 36
+    dataId: 36
+    isRequired: true
+    order: 4
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Transmission Oil"
+    externalLabel: "TransmissionOilOK"
+    externalId: 45
+    dataId: 45
+    isRequired: true
+    order: 7
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Runabout"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Welders"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Rear Engine Oil"
+    externalLabel: "RearEngineOilOK"
+    externalId: 32
+    dataId: 32
+    isRequired: true
+    order: 13
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added"
+    choices: "OK"
+    choices: "Added"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Rear Radiator"
+    externalLabel: "RearRadiatorOK"
+    externalId: 121
+    dataId: 140
+    isRequired: true
+    order: 16
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Rear Transmission Oil"
+    externalLabel: "RearTransmissionOilOK"
+    externalId: 124
+    dataId: 143
+    isRequired: true
+    order: 19
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Rear Brake Oil"
+    externalLabel: "RearBrakeOilOK"
+    externalId: 127
+    dataId: 146
+    isRequired: true
+    order: 22
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hydraulic Oil"
+    externalLabel: "HydraulicOilOK"
+    externalId: 51
+    dataId: 51
+    isRequired: true
+    order: 25
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Crusher"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Forklift"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LoaderPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerSP"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TeleHand"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "AdBlue"
+    externalLabel: "AdBlueOK"
+    externalId: 146
+    dataId: 168
+    isRequired: true
+    order: 28
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    sourceDataValues: "OK,Added,NA"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Truck18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Transfer Box Oil"
+    externalLabel: "TransferBoxOilOK"
+    externalId: 149
+    dataId: 171
+    isRequired: true
+    order: 31
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    sourceDataValues: "OK,Added,NA"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hydraulic Steering Oil"
+    externalLabel: "HydraulicSteeringOilOK"
+    externalId: 152
+    dataId: 174
+    isRequired: true
+    order: 34
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    sourceDataValues: "OK,Added,NA"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Separator Oil"
+    externalLabel: "SeparatorOilOK"
+    externalId: 172
+    dataId: 194
+    isRequired: true
+    order: 40
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Brake Resevoir Check"
+    externalLabel: "BrakeResOK"
+    externalId: 186
+    dataId: 211
+    isRequired: true
+    order: 42
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check 2 Stroke Fuel being used (Green Container)"
+    externalLabel: "StrokeOK"
+    externalId: 196
+    dataId: 226
+    isRequired: true
+    order: 44
+    type: EXCLUSIVE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check Chain Bar Oil is topped up every use."
+    externalLabel: "ChainBarOK"
+    externalId: 205
+    dataId: 235
+    isRequired: true
+    order: 45
+    type: EXCLUSIVE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Equalizer Bar. Lubricate where labelled"
+    externalLabel: "equalizerBarCentreBeamLubricatewithGreaseorOilwhereinstructedbyfitteddecals"
+    externalId: 232
+    dataId: 262
+    isRequired: true
+    order: 46
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,NA"
+    choices: "OK"
+    choices: "Added"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Pump Oil Check"
+    externalLabel: "pumpOilCheck"
+    externalId: 249
+    dataId: 279
+    isRequired: true
+    order: 49
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Compressor Oil"
+    externalLabel: "compressoroil"
+    externalId: 250
+    dataId: 280
+    isRequired: true
+    order: 50
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Differential Oil (637K & 627H)"
+    externalLabel: "DifferentialOil"
+    externalId: 252
+    dataId: 282
+    isRequired: true
+    order: 52
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Coolant"
+    externalLabel: "coolant"
+    externalId: 276
+    dataId: 306
+    isRequired: true
+    order: 54
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Grease points"
+    externalLabel: "greasePoints"
+    externalId: 277
+    dataId: 307
+    isRequired: true
+    order: 55
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Fuel"
+    externalLabel: "fuel"
+    externalId: 278
+    dataId: 308
+    isRequired: true
+    order: 56
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Engine Oil Level"
+    externalLabel: "auxiliaryMotorEngineOilLevel"
+    externalId: 279
+    dataId: 309
+    isRequired: true
+    order: 57
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Strawblower (AC040) \342\200\223 Motor Oil, Coolant and Grease Points"
+    externalLabel: "strawblowerMotorOilCoolantAndGreasePoints"
+    externalId: 289
+    dataId: 319
+    isRequired: true
+    order: 58
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Lime Spreader \342\200\223 Hydraulics, Hoses & Grease Points"
+    externalLabel: "limeSpreaderHydraulicsHosesGreasePoints"
+    externalId: 291
+    dataId: 321
+    isRequired: true
+    order: 59
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  showSaveDraftCommand: true
+  order: 1
+  visibility {
+    action: HIDE
+    grouping: OR
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "GPSEquip"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Containr"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Lasers"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "RollerTw"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "SiteShed"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "TestEquip"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Trailers"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "TrailerTr"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Bucket"
+    }
+    rule {
+      type: VALUE
+      comparison: CONTAINS
+      dataId: 199
+      valueType: INT_LIST
+      intListValue: 0
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Height"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Ancill"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Survey"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Workshop"
+    }
+    clearValueOnHide: false
+    resetValueOnHide: false
+  }
+}
+formCards {
+  name: "Safety Checks"
+  root: false
+  externalId: 3
+  showSendCommand: true
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "AutoGreaseComment"
+    externalId: 54
+    dataId: 56
+    isRequired: true
+    order: 1
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 55
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "QuickHitchComments"
+    externalId: 58
+    dataId: 60
+    isRequired: true
+    order: 3
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 59
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "DrainedAirTanksComments"
+    externalId: 61
+    dataId: 63
+    isRequired: true
+    order: 5
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 61
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "PaintPanelComments"
+    externalId: 63
+    dataId: 65
+    isRequired: true
+    order: 7
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 64
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "GroundEngagingComments"
+    externalId: 65
+    dataId: 67
+    isRequired: true
+    order: 9
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 66
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for No)"
+    externalLabel: "ChainsStropsComments"
+    externalId: 67
+    dataId: 69
+    isRequired: true
+    order: 11
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 68
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "HydraulicHoseComments"
+    externalId: 69
+    dataId: 71
+    isRequired: true
+    order: 13
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 70
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "LightsHazardsComments"
+    externalId: 71
+    dataId: 73
+    isRequired: true
+    order: 15
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 72
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "FireExtinguisgerComments"
+    externalId: 73
+    dataId: 75
+    isRequired: true
+    order: 17
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 74
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "EmergencyBowlComments"
+    externalId: 75
+    dataId: 77
+    isRequired: true
+    order: 19
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 76
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "SafetySystemsComments"
+    externalId: 83
+    dataId: 85
+    isRequired: true
+    order: 21
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 84
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "GaugesComments"
+    externalId: 85
+    dataId: 87
+    isRequired: true
+    order: 23
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 86
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "MirrorsWindowComments"
+    externalId: 87
+    dataId: 89
+    isRequired: true
+    order: 25
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 88
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "GPSCallibrationComments"
+    externalId: 89
+    dataId: 91
+    isRequired: true
+    order: 27
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 90
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "ParkFootBrakeComments"
+    externalId: 91
+    dataId: 93
+    isRequired: true
+    order: 29
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 92
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "RetarderComments"
+    externalId: 214
+    dataId: 244
+    isRequired: true
+    order: 31
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 243
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "WOFRegRUCComments"
+    externalId: 95
+    dataId: 97
+    isRequired: true
+    order: 33
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 96
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "TailgateComment"
+    externalId: 115
+    dataId: 134
+    isRequired: true
+    order: 35
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 133
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "TiedownsComment"
+    externalId: 117
+    dataId: 136
+    isRequired: true
+    order: 37
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 135
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: true
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "SpareWheelComment"
+    externalId: 131
+    dataId: 150
+    isRequired: true
+    order: 39
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 149
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "WheelsTyresWheelNutsComment"
+    externalId: 158
+    dataId: 180
+    isRequired: true
+    order: 41
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 160
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "TracksSprocketsRollersCommen"
+    externalId: 159
+    dataId: 181
+    isRequired: true
+    order: 43
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 161
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "SafetyChainComment"
+    externalId: 160
+    dataId: 182
+    isRequired: true
+    order: 45
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 162
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "JockeyWheelComment"
+    externalId: 161
+    dataId: 183
+    isRequired: true
+    order: 47
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 163
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "TrailerBrakingSystemComment"
+    externalId: 162
+    dataId: 184
+    isRequired: true
+    order: 49
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 164
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "WinchWinchRopeComment"
+    externalId: 163
+    dataId: 185
+    isRequired: true
+    order: 51
+    maxSize: 24
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 165
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "ElevatorsComment"
+    externalId: 164
+    dataId: 186
+    isRequired: true
+    order: 53
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 166
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Blue Card Warning"
+    externalLabel: "BlueCardWarning"
+    externalId: 202
+    dataId: 232
+    isRequired: false
+    order: 56
+    defaultText: "DO NOT USE THIS EQUIPMENT. Contact your Supervisor to be Blue Carded."
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 231
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "StructuralComment"
+    externalId: 185
+    dataId: 208
+    isRequired: true
+    order: 58
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 207
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "BladeConditionComment"
+    externalId: 190
+    dataId: 220
+    isRequired: true
+    order: 61
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 219
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "(reason for Fault)"
+    externalLabel: "GuardCleanComment"
+    externalId: 193
+    dataId: 223
+    isRequired: true
+    order: 63
+    maxSize: 100
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 221
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "PPE List"
+    externalLabel: "CorrectPPEList"
+    externalId: 199
+    dataId: 229
+    isRequired: false
+    order: 65
+    defaultText: "Safety Glasses, Hard Hat with full face visor, Ear Muffs, Chaps, Gloves, Steel Cap Boots, Dust Mask or respirator (if required)."
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Fault Warning"
+    externalLabel: "FaultWarning"
+    externalId: 208
+    dataId: 238
+    isRequired: false
+    order: 70
+    defaultText: "IF YOU FIND ANY FAULTS CONTACT YOUR SUPERVISOR BEFORE OPERATING THIS EQUIPMENT."
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 207
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 219
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 237
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  textFields {
+    label: "PrestartMss"
+    externalLabel: "prestartMss"
+    externalId: 296
+    dataId: 326
+    isRequired: false
+    order: 123
+    defaultText: "Prestart attachment NOW to log maintenance issue(s)"
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 325
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  choiceGroupFields {
+    label: "AutoGrease/Greased"
+    externalLabel: "AutoGreaseGreased"
+    externalId: 53
+    dataId: 55
+    isRequired: true
+    order: 0
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Forklifts"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Quick Hitch"
+    externalLabel: "QuickHitch"
+    externalId: 57
+    dataId: 59
+    isRequired: true
+    order: 2
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Drained Air Tanks"
+    externalLabel: "DrainedAirTanks"
+    externalId: 59
+    dataId: 61
+    isRequired: true
+    order: 4
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Runabout"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bobcat"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Crusher"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozer30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Forklift"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollersSP"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 13
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Forklifts"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperHy"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LoaderSk"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Paint Panel Damage"
+    externalLabel: "PaintPanelDamage"
+    externalId: 62
+    dataId: 64
+    isRequired: true
+    order: 6
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Ground Engaging HWare"
+    externalLabel: "GroundEngagingTools"
+    externalId: 64
+    dataId: 66
+    isRequired: true
+    order: 8
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bobcat"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Crusher"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozer30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LoaderPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerSP"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Chains / StropsTagged / Onboard"
+    externalLabel: "ChainsStropsTaggedOnboard"
+    externalId: 66
+    dataId: 68
+    isRequired: true
+    order: 10
+    type: EXCLUSIVE
+    sourceChoices: "Yes,No,NA"
+    choices: "Yes"
+    choices: "No"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozer30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hydraulic Hoses"
+    externalLabel: "HydraulicHoses"
+    externalId: 68
+    dataId: 70
+    isRequired: true
+    order: 12
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailersTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Lights and Hazards"
+    externalLabel: "LightsHazards"
+    externalId: 70
+    dataId: 72
+    isRequired: true
+    order: 14
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "FireExt/First Aid"
+    externalLabel: "FireExtFirstAid"
+    externalId: 72
+    dataId: 74
+    isRequired: true
+    order: 16
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperHy"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozersTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compactor"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LoaderSk"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerSP"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "EmergencyBowlDrop"
+    externalLabel: "EmergencyBowlDrop"
+    externalId: 74
+    dataId: 76
+    isRequired: true
+    order: 18
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Safety Systems"
+    externalLabel: "SafetySystems"
+    externalId: 82
+    dataId: 84
+    isRequired: true
+    order: 20
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Gauges"
+    externalLabel: "Gauges"
+    externalId: 84
+    dataId: 86
+    isRequired: true
+    order: 22
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TestEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Mirrors,Windows,Cam"
+    externalLabel: "MirrorsWindowCamera"
+    externalId: 86
+    dataId: 88
+    isRequired: true
+    order: 24
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "GPS Callibration"
+    externalLabel: "GPSCallibration"
+    externalId: 88
+    dataId: 90
+    isRequired: true
+    order: 26
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozer30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: true
+      resetValueOnHide: true
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "ParkBrake/FootBrake"
+    externalLabel: "ParkBrakeFootBrake"
+    externalId: 90
+    dataId: 92
+    isRequired: true
+    order: 28
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: HIDE
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Compress"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Containr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Generatr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Lasers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Pumps"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "RollerTw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SiteShed"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "SmallPl"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "GPSEquip"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Retarder"
+    externalLabel: "Retarder"
+    externalId: 213
+    dataId: 243
+    isRequired: true
+    order: 30
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperHy"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "WOF/COF/Rego/RUC"
+    externalLabel: "WOFRegoRUC"
+    externalId: 94
+    dataId: 96
+    isRequired: true
+    order: 32
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault,NA"
+    choices: "Ok"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tailgate Secure"
+    externalLabel: "TailgateSecure"
+    externalId: 114
+    dataId: 133
+    isRequired: true
+    order: 34
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tiedowns Adequate"
+    externalLabel: "TiedownsAdequate"
+    externalId: 116
+    dataId: 135
+    isRequired: true
+    order: 36
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Spare Wheel"
+    externalLabel: "SpareWheel"
+    externalId: 130
+    dataId: 149
+    isRequired: true
+    order: 38
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trucks"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Wheels/Tyres/Wheel Nuts"
+    externalLabel: "WheelsTyresWheelNuts"
+    externalId: 138
+    dataId: 160
+    isRequired: true
+    order: 40
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperHy"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Forklift"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Grader20"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterLes"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterPlu"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Loader18"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "LightV"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tracks/Sprockets/Rollers"
+    externalLabel: "TracksSprocketsRollers"
+    externalId: 139
+    dataId: 161
+    isRequired: true
+    order: 42
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Crusher"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dozers30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozerTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav30"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ExcavTr"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Excav20"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Safety Chain"
+    externalLabel: "SafetyChain"
+    externalId: 140
+    dataId: 162
+    isRequired: true
+    order: 44
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Jockey Wheel"
+    externalLabel: "JockeyWheel"
+    externalId: 141
+    dataId: 163
+    isRequired: true
+    order: 46
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "TrailerBrakingSystem"
+    externalLabel: "TrailerBrakingSystem"
+    externalId: 142
+    dataId: 164
+    isRequired: true
+    order: 48
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Winch/Winch Rope"
+    externalLabel: "WinchWinchRope"
+    externalId: 143
+    dataId: 165
+    isRequired: true
+    order: 50
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DozersTr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Elevators"
+    externalLabel: "Elevators"
+    externalId: 144
+    dataId: 166
+    isRequired: true
+    order: 52
+    type: EXCLUSIVE
+    sourceChoices: "OK,Fault,NA"
+    choices: "OK"
+    choices: "Fault"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapS"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "MScrapT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Ejector Rollers Clean"
+    externalLabel: "EjectorRollersClean"
+    externalId: 145
+    dataId: 167
+    isRequired: true
+    order: 54
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,NA"
+    choices: "YES"
+    choices: "NO"
+    choices: "NA"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "DumperRT"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumper40"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Have you been Blue Carded on this equipment?"
+    externalLabel: "BlueCard"
+    externalId: 201
+    dataId: 231
+    isRequired: true
+    order: 55
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Structural/Safety Integrity Check Completed?"
+    externalLabel: "StructuralCheck"
+    externalId: 184
+    dataId: 207
+    isRequired: true
+    order: 57
+    type: EXCLUSIVE
+    sourceChoices: "YES,FAULT"
+    choices: "YES"
+    choices: "FAULT"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Ancill"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Height"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Bucket"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Workshop"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Are you using the correct blade for the material being cut"
+    externalLabel: "CorrectBlade"
+    externalId: 188
+    dataId: 218
+    isRequired: true
+    order: 59
+    type: MULTIPLE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Is the blade free from chips, cracks or defects?"
+    externalLabel: "BladeCondition"
+    externalId: 189
+    dataId: 219
+    isRequired: true
+    order: 60
+    type: EXCLUSIVE
+    sourceChoices: "YES,FAULT"
+    choices: "YES"
+    choices: "FAULT"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 122
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Is the guard clean and tightened?"
+    externalLabel: "GuardClean"
+    externalId: 191
+    dataId: 221
+    isRequired: true
+    order: 62
+    type: EXCLUSIVE
+    sourceChoices: "YES,FAULT"
+    choices: "YES"
+    choices: "FAULT"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Is the water supply sufficient for the task."
+    externalLabel: "WaterSupply"
+    externalId: 194
+    dataId: 224
+    isRequired: true
+    order: 64
+    type: MULTIPLE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Do you have the appropriate PPE required to operate this saw? (see list above)"
+    externalLabel: "CorrectPPE"
+    externalId: 198
+    dataId: 228
+    isRequired: true
+    order: 66
+    type: MULTIPLE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check there is a mitt on the saw"
+    externalLabel: "CheckMitt"
+    externalId: 200
+    dataId: 230
+    isRequired: true
+    order: 67
+    type: MULTIPLE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "ConcSaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check Bar is secure"
+    externalLabel: "BarCheck"
+    externalId: 206
+    dataId: 236
+    isRequired: true
+    order: 68
+    type: EXCLUSIVE
+    sourceChoices: "YES"
+    choices: "YES"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check Chain Brake is Operational"
+    externalLabel: "ChainBrakeCheck"
+    externalId: 207
+    dataId: 237
+    isRequired: true
+    order: 69
+    type: EXCLUSIVE
+    sourceChoices: "YES,FAULT"
+    choices: "YES"
+    choices: "FAULT"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Chainsaw"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tow Ball + Coupling Size Checked"
+    externalLabel: "towBallcouplingsizechecked"
+    externalId: 218
+    dataId: 248
+    isRequired: true
+    order: 71
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Trailer Secured to Vehicle"
+    externalLabel: "trailerSecuredtovehicle"
+    externalId: 224
+    dataId: 254
+    isRequired: true
+    order: 72
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Safety Chains Secure"
+    externalLabel: "safetychainssecure"
+    externalId: 225
+    dataId: 255
+    isRequired: true
+    order: 73
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Trailers"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "King Pin Correct Size"
+    externalLabel: "kingPenCorrectSize"
+    externalId: 226
+    dataId: 256
+    isRequired: true
+    order: 74
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Fifth Wheel & Ring Feeder Secure"
+    externalLabel: "fifthWheelandRingFeederLocatedCorrectly"
+    externalId: 227
+    dataId: 257
+    isRequired: true
+    order: 75
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Air/Hydraulic/Electrical Couplings Fitted Correctly"
+    externalLabel: "aIRHYDRAULICELECTRICALCouplingsFittedCorrectly"
+    externalId: 228
+    dataId: 258
+    isRequired: true
+    order: 76
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO"
+    choices: "YES"
+    choices: "NO"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "TrailerTr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Annual certification with Ferntech"
+    externalLabel: "annualcertificationwithFerntech"
+    externalId: 237
+    dataId: 267
+    isRequired: true
+    order: 77
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check batteries, drone, controller, aero point, GPS."
+    externalLabel: "checkbatteriesdronecontrolleraeropointGPS"
+    externalId: 238
+    dataId: 268
+    isRequired: true
+    order: 78
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check Rotors for dirt, cracks or damage."
+    externalLabel: "checkRotorsfordirtcracksordamage"
+    externalId: 239
+    dataId: 269
+    isRequired: true
+    order: 79
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check Camera, remove lenscap and travel brace."
+    externalLabel: "checkCameraremovelenscapandtravelbrace"
+    externalId: 240
+    dataId: 270
+    isRequired: true
+    order: 80
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check drone housing & batteries for cracks"
+    externalLabel: "checkdronehousingbatteriesforcracks"
+    externalId: 241
+    dataId: 271
+    isRequired: true
+    order: 81
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check battery for swelling"
+    externalLabel: "checkbatteryforswelling"
+    externalId: 242
+    dataId: 272
+    isRequired: true
+    order: 82
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check controller for damage"
+    externalLabel: "checkcontrollerfordamage"
+    externalId: 243
+    dataId: 273
+    isRequired: true
+    order: 83
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Ensure rotors are correctly seated when attached to drone."
+    externalLabel: "ensurerotorsarecorrectlyseatedwhenattachedtodrone"
+    externalId: 244
+    dataId: 274
+    isRequired: true
+    order: 84
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check SD card is inserted & has space for photos"
+    externalLabel: "checkSDcardisinsertedhasspaceforphotos"
+    externalId: 245
+    dataId: 275
+    isRequired: true
+    order: 85
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Controller on check for messages, check drone is linked to controller"
+    externalLabel: "controlleroncheckformessagescheckdroneislinkedtocontroller"
+    externalId: 246
+    dataId: 276
+    isRequired: true
+    order: 86
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Check flight details are correct and return to home altitude is correct"
+    externalLabel: "checkflightdetailsarecorrectandreturntohomealtitudeiscorrect"
+    externalId: 247
+    dataId: 277
+    isRequired: true
+    order: 87
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Survey"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hopper, Feeder, Grizzly blockages"
+    externalLabel: "HopperFeederGrizzlyblockages"
+    externalId: 254
+    dataId: 284
+    isRequired: true
+    order: 88
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: OR
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Crusher wear plate condition and security"
+    externalLabel: "crusherWearPlateConditionAndSecurity"
+    externalId: 255
+    dataId: 285
+    isRequired: true
+    order: 89
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Blow bar / Hammer wear"
+    externalLabel: "blowBarHammerWear"
+    externalId: 256
+    dataId: 286
+    isRequired: true
+    order: 90
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Crusher gap setting check and adjustment"
+    externalLabel: "crusherGapSettingCheckAndAdjustment"
+    externalId: 257
+    dataId: 287
+    isRequired: true
+    order: 91
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Greasing Crusher bearings"
+    externalLabel: "greasingCrusherBearings"
+    externalId: 258
+    dataId: 288
+    isRequired: true
+    order: 92
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Conveyor \342\200\223 belt tracking and condition"
+    externalLabel: "conveyorBeltTrackingAndCondition"
+    externalId: 259
+    dataId: 289
+    isRequired: true
+    order: 93
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Conveyor \342\200\223 rollers"
+    externalLabel: "conveyorRollers"
+    externalId: 260
+    dataId: 290
+    isRequired: true
+    order: 94
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Conveyor \342\200\223 skirting rubber check, spillage issues"
+    externalLabel: "conveyorSkirtingRubberCheckSpillageIssues"
+    externalId: 261
+    dataId: 291
+    isRequired: true
+    order: 95
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Conveyor scraper blade check"
+    externalLabel: "conveyorScraperBladeCheck"
+    externalId: 262
+    dataId: 292
+    isRequired: true
+    order: 96
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Screen media / grizzly / punch plate wear and tension check"
+    externalLabel: "screenMediaGrizzlyPunchPlateWearAndTensionCheck"
+    externalId: 263
+    dataId: 293
+    isRequired: true
+    order: 97
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Screen and chute wear plates"
+    externalLabel: "screenAndChuteWearPlates"
+    externalId: 265
+    dataId: 295
+    isRequired: true
+    order: 98
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Main frame, supporting struts, rams and locking pins"
+    externalLabel: "mainFrameSupportingStrutsRamsAndLockingPins"
+    externalId: 266
+    dataId: 296
+    isRequired: true
+    order: 99
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tracks, sprockets, rollers"
+    externalLabel: "tracksSprocketsRollers"
+    externalId: 267
+    dataId: 297
+    isRequired: true
+    order: 100
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Safety guards and covers secure"
+    externalLabel: "safetyGuardsAndCoversSecure"
+    externalId: 268
+    dataId: 298
+    isRequired: true
+    order: 101
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Engine covers, doors and locks"
+    externalLabel: "engineCoversDoorsAndLocks"
+    externalId: 269
+    dataId: 299
+    isRequired: true
+    order: 102
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hydraulic leaks"
+    externalLabel: "hydraulicLeaks"
+    externalId: 270
+    dataId: 300
+    isRequired: true
+    order: 103
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Gauges and controls, safety systems"
+    externalLabel: "gaugesAndControlsSafetySystems"
+    externalId: 271
+    dataId: 301
+    isRequired: true
+    order: 104
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "E-Stops, main isolator, lockout equipment"
+    externalLabel: "eStopsMainIsolatorLockoutEquipment"
+    externalId: 272
+    dataId: 302
+    isRequired: true
+    order: 105
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Remote controls"
+    externalLabel: "remoteControls"
+    externalId: 273
+    dataId: 303
+    isRequired: true
+    order: 106
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Spillage housekeeping"
+    externalLabel: "spillageHousekeeping"
+    externalId: 274
+    dataId: 304
+    isRequired: true
+    order: 107
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Tools and equipment"
+    externalLabel: "toolsAndEquipment"
+    externalId: 275
+    dataId: 305
+    isRequired: true
+    order: 108
+    type: EXCLUSIVE
+    sourceChoices: "YES,NO,N/A"
+    choices: "YES"
+    choices: "NO"
+    choices: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Quarry"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Pipes & Hoses"
+    externalLabel: "auxiliaryMotorPipesHoses"
+    externalId: 281
+    dataId: 311
+    isRequired: true
+    order: 109
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Exhaust Security"
+    externalLabel: "auxiliaryMotorExhaustSecurity"
+    externalId: 282
+    dataId: 312
+    isRequired: true
+    order: 110
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Fuel Lines"
+    externalLabel: "auxiliaryMotorFuelLines"
+    externalId: 283
+    dataId: 313
+    isRequired: true
+    order: 111
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Mounts"
+    externalLabel: "auxiliaryMotorMounts"
+    externalId: 284
+    dataId: 314
+    isRequired: true
+    order: 112
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Auxiliary Motor \342\200\223 Fuel Tank Security"
+    externalLabel: "auxiliaryMotorFuelTankSecurity"
+    externalId: 285
+    dataId: 315
+    isRequired: true
+    order: 113
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "WaterCrt"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Strawblower (AC040) \342\200\223 Belt Condition"
+    externalLabel: "strawblowerBeltCondition"
+    externalId: 286
+    dataId: 316
+    isRequired: true
+    order: 114
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Strawblower (AC040) \342\200\223 Manifolds, Radiator & Cooling System clear of debris, cover stowed"
+    externalLabel: "strawblowerManifoldsRadiatorCoolingSystemClearOfDebrisCoverStowed"
+    externalId: 287
+    dataId: 317
+    isRequired: true
+    order: 115
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Strawblower (AC040) \342\200\223 Auger (Flails), Fan and Shoots clear of blockages"
+    externalLabel: "strawblowerAugerFlailsFanAndShootsClearOfBlockages"
+    externalId: 288
+    dataId: 318
+    isRequired: true
+    order: 116
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Dumpertr"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Lime Spreader \342\200\223 Clear all lime deposits in Auger, Hopper, Hoses and Control Mechanisms"
+    externalLabel: "limeSpreaderClearAllLimeDepositsInAugerHopperHosesAndControlMechanisms"
+    externalId: 290
+    dataId: 320
+    isRequired: true
+    order: 117
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "HeavyT"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Coupling check"
+    externalLabel: "couplingCheck"
+    externalId: 292
+    dataId: 322
+    isRequired: true
+    order: 119
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Hoses secured and leak free"
+    externalLabel: "hosesSecuredAndLeakFree"
+    externalId: 293
+    dataId: 323
+    isRequired: true
+    order: 120
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Grease points"
+    externalLabel: "greasePoints"
+    externalId: 294
+    dataId: 324
+    isRequired: true
+    order: 121
+    type: EXCLUSIVE
+    sourceChoices: "OK,Added,N/A"
+    choices: "OK"
+    choices: "Added"
+    choices: "N/A"
+    sourceDataValues: "OK,Added,N/A"
+    dataValues: "OK"
+    dataValues: "Added"
+    dataValues: "N/A"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Attachment or Implement check "
+    externalLabel: "attachmentOrImplementCheck"
+    externalId: 295
+    dataId: 325
+    isRequired: true
+    order: 122
+    type: EXCLUSIVE
+    sourceChoices: "Ok,Fault"
+    choices: "Ok"
+    choices: "Fault"
+    sourceDataValues: "Ok,Fault"
+    dataValues: "Ok"
+    dataValues: "Fault"
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: IS
+        dataId: 128
+        valueType: STRING
+        stringValue: "Tractors"
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  showSaveDraftCommand: true
+  order: 2
+  visibility {
+    action: HIDE
+    grouping: OR
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Containr"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Lasers"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "SiteShed"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "TestEquip"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Generator"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "Bucket"
+    }
+    rule {
+      type: VALUE
+      comparison: IS
+      dataId: 128
+      valueType: STRING
+      stringValue: "GPSEquip"
+    }
+    rule {
+      type: VALUE
+      comparison: CONTAINS
+      dataId: 199
+      valueType: INT_LIST
+      intListValue: 0
+    }
+    clearValueOnHide: false
+    resetValueOnHide: false
+  }
+}
+formCards {
+  name: "Maint Issues/Comments"
+  root: false
+  externalId: 5
+  showSendCommand: true
+  textFields {
+    label: "Maintenance Issue"
+    externalLabel: "YCMaintItem"
+    externalId: 105
+    dataId: 118
+    isRequired: false
+    order: 0
+    maxSize: 255
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Maintenance Issue 2"
+    externalLabel: "YCMaintItem2"
+    externalId: 106
+    dataId: 119
+    isRequired: false
+    order: 1
+    maxSize: 255
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Maintenance Issue 3"
+    externalLabel: "YCMaintItem3"
+    externalId: 107
+    dataId: 120
+    isRequired: false
+    order: 2
+    maxSize: 255
+    constraint: NONE
+    type: SINGLE_LINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  showSaveDraftCommand: true
+  order: 3
+}
+summaryTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: "Inspection Template "
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 28
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: ""
+  }
+}
+tags {
+  label: "Allusers"
+}
+tags {
+  label: "Subcontractor"
+}
+tags {
+  label: "Hb"
+}
+defaultData {
+  dataId: 213
+  value: "false"
+  type: STANDARD
+}
+defaultData {
+  dataId: 114
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 50
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 199
+  value: "NO"
+  type: STANDARD
+}
+defaultData {
+  dataId: 148
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 214
+  value: "false"
+  type: STANDARD
+}
+defaultData {
+  dataId: 127
+  value: "{Message.Model}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 124
+  value: "{Message.Latitude}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 125
+  value: "{Message.Longitude}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 115
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 145
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 122
+  value: "MMS"
+  type: STANDARD
+}
+defaultData {
+  dataId: 113
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 139
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 112
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 35
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 142
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 111
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 110
+  value: "unalloc"
+  type: STANDARD
+}
+defaultData {
+  dataId: 44
+  value: "0"
+  type: STANDARD
+}
+defaultData {
+  dataId: 33
+  value: "0"
+  type: STANDARD
+}
+action {
+  type: JS_FUNCTION
+  event {
+    type: VALUE_CHANGE
+    sourceDataId: 28
+  }
+  jsFunctionName: "plantItemValueChange"
+}
+action {
+  type: JS_FUNCTION
+  event {
+    type: VALUE_CHANGE
+    sourceDataId: 3
+    sourceDataId: 98
+  }
+  jsFunctionName: "jobNumberValueChange"
+}
+cardId: 5
+dataId: 327
+fieldId: 297
+jsFunctions: "function plantItemValueChange(msgData) {\n    var data = {};\n    if (msgData.PlantCode) {\n        data[\'SelectedPlantItemModel\'] = msgData.PlantCode.Model;\n        //data[\'pim\'] = msgData.PlantCode.Model;\n     } else {\n        data[\'SelectedPlantItemModel\'] = \"\";\n        //data[\'pim\'] = \"\";\n     }\n    return { data: data };\n}\n\nfunction isJobZoneSitewide(jobZone) {\n    var jobZoneSitewide = \"false\";\n    if (jobZone && jobZone.ProjectZoneDescription && jobZone.ProjectZoneDescription.toUpperCase().indexOf(\"-SW\") !== -1) {\n    \tjobZoneSitewide = \"true\";\n    }\n    return jobZoneSitewide;\n}\n\nfunction jobNumberValueChange(msgData)\n{ \n  var data = {};\n  if (msgData.JobNo) {\n    data[\'ViewJobZone\'] = msgData.JobNo.ViewJobZones;\n    data[\'ViewJobZoneSitewide\'] = isJobZoneSitewide(msgData.JobZone);\n    data[\'ViewJobSchedule\'] = msgData.JobNo.ViewJobSchedules;\n    data[\'ViewJobScheduleSitewide\'] = isJobScheduleSitewide(msgData.JobSchedule);\n    data[\'JobNo1\'] = msgData.JobNo.JobNumber;\n\n } else {\n    data[\'ViewJobZone\'] = \"\";\n    data[\'ViewJobSchedule\'] = \"\";\n    data[\'JobNo1\'] = \"\";\n    data[\'ViewJobZoneSitewide\'] = \"false\";\n    data[\'ViewJobScheduleSitewide\'] = \"false\";\n}\n  return { data: data };\n}\n\n\nfunction isJobScheduleSitewide(jobSchedule) {\n    var jobScheduleSitewide = \"false\";\n    if (jobSchedule && jobSchedule.Combo && jobSchedule.Combo.toUpperCase().indexOf(\"-SW\") !== -1) {\n    \tjobScheduleSitewide = \"true\";\n    }\n    return jobScheduleSitewide;\n}\n\nfunction jobScheduleValueChange(msgData)\n{ \n  var data = {};\n  data[\'ViewJobScheduleSitewide\'] = isJobScheduleSitewide(msgData.JobSchedule);\n  return { data: data };\n}"

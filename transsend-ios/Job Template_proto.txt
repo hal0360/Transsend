@@ -1,0 +1,233 @@
+accountId: "2e87b8e4-d1de-4397-aee8-8924da003e0a"
+externalNumericId: -1116826630062926724
+externalId: "571b7699-806e-4506-9d59-2d08620eb7e2"
+name: "Job Template"
+root: true
+externalLabel: "MMSJobList"
+collectionExternalLabel: "MMSJobLists"
+externalName: "MMSJobList"
+sourceSummaryTemplate: "{JobDescription}"
+longName: "Template for Jobs List"
+metaData {
+  dataId: 17
+  key: "JobID"
+}
+settings {
+  advancedOptionsAllowed: false
+  autoDeleteReply: false
+  replyAllowed: false
+  resendAllowed: true
+  encryptionType: "None"
+  captureLocation: false
+  showCardsAsTabs: true
+  useLastKnownPositionForLocation: false
+  autoReply: false
+}
+formCards {
+  name: "Job"
+  root: true
+  externalId: 2
+  showSendCommand: false
+  textFields {
+    label: "JobNumber"
+    externalLabel: "JobNumber"
+    externalId: 8
+    dataId: 10
+    isRequired: true
+    order: 0
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "JobDescription"
+    externalLabel: "JobDescription"
+    externalId: 9
+    dataId: 11
+    isRequired: true
+    order: 1
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Combo"
+    externalLabel: "Combo"
+    externalId: 15
+    dataId: 18
+    isRequired: true
+    order: 2
+    type: STRING
+    validationType: ALWAYS
+    visibility {
+      action: HIDE
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: HAS_VALUE
+        dataId: 18
+        valueType: STRING
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "ProjectNumber"
+    externalLabel: "ProjectNumber"
+    externalId: 16
+    dataId: 19
+    isRequired: false
+    order: 3
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "DebtorName"
+    externalLabel: "DebtorName"
+    externalId: 12
+    dataId: 14
+    isRequired: true
+    order: 4
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "SiteAddress"
+    externalLabel: "SiteAddress"
+    externalId: 11
+    dataId: 13
+    isRequired: true
+    order: 5
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Supervisor"
+    externalLabel: "Supervisor"
+    externalId: 10
+    dataId: 12
+    isRequired: true
+    order: 6
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "ProfitCentre"
+    externalLabel: "ProfitCentre"
+    externalId: 13
+    dataId: 15
+    isRequired: true
+    order: 7
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "JobContact"
+    externalLabel: "JobContact"
+    externalId: 14
+    dataId: 16
+    isRequired: true
+    order: 8
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "JobContactNumber"
+    externalLabel: "JobContactNumber"
+    externalId: 17
+    dataId: 20
+    isRequired: true
+    order: 9
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "IndexGroup"
+    externalLabel: "IndexGroup"
+    externalId: 18
+    dataId: 21
+    isRequired: true
+    order: 10
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  showSaveDraftCommand: false
+  order: 0
+}
+summaryTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: ""
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 11
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: ""
+  }
+}
+titleTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: ""
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 10
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: ""
+  }
+}
+searchTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: ""
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 11
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: ""
+  }
+}
+sourceTitleTemplate: "{JobNumber}"
+sourceSearchTemplate: "{JobDescription}"
+cardId: 2
+dataId: 21
+fieldId: 18

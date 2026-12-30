@@ -1,0 +1,298 @@
+accountId: "77e0e2bd-ce69-4515-b099-e2f7d6267946"
+externalNumericId: 908526110139268663
+externalId: "12d9ebb3-8072-4925-8cf9-de3b6ba360c8"
+name: "Timesheet Hour Entry"
+root: false
+externalLabel: "MMSTimeSheet"
+collectionExternalLabel: "timesheetHours"
+longName: "Timesheet Hour Entry Child Template"
+metaData {
+  dataId: 27
+  key: "OverNight"
+}
+metaData {
+  dataId: 26
+  key: "StayAway"
+}
+metaData {
+  dataId: 13
+  key: "Employee"
+}
+metaData {
+  dataId: 16
+  key: "TimeSheetDate"
+}
+metaData {
+  dataId: 17
+  key: "Photo"
+}
+settings {
+  advancedOptionsAllowed: false
+  autoDeleteReply: false
+  replyAllowed: false
+  resendAllowed: true
+  encryptionType: "None"
+  captureLocation: false
+  showCardsAsTabs: true
+  useLastKnownPositionForLocation: true
+  autoReply: false
+}
+formCards {
+  name: "Time Hour Entry"
+  root: true
+  externalId: 1
+  showSendCommand: false
+  textFields {
+    label: "Hours:"
+    externalLabel: "Hours"
+    externalId: 12
+    dataId: 12
+    isRequired: true
+    order: 5
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  textFields {
+    label: "Notes"
+    externalLabel: "Notes"
+    externalId: 16
+    dataId: 25
+    isRequired: false
+    order: 13
+    maxSize: 160
+    constraint: NONE
+    type: MULTILINE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Break"
+    externalLabel: "TSBreak"
+    externalId: 14
+    dataId: 19
+    isRequired: true
+    order: 3
+    type: POPUP
+    sourceChoices: "0,1/4,1/2,3/4,1"
+    choices: "0"
+    choices: "1/4"
+    choices: "1/2"
+    choices: "3/4"
+    choices: "1"
+    sourceDataValues: "0,0.25,0.50,0.75,1.0"
+    dataValues: "0"
+    dataValues: "0.25"
+    dataValues: "0.50"
+    dataValues: "0.75"
+    dataValues: "1.0"
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: false
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Remedials"
+    externalLabel: "Remedials"
+    externalId: 17
+    dataId: 28
+    isRequired: true
+    order: 7
+    type: EXCLUSIVE
+    sourceChoices: "No,Yes"
+    choices: "No"
+    choices: "Yes"
+    sourceDataValues: "0,1"
+    dataValues: "0"
+    dataValues: "1"
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: false
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Out Division"
+    externalLabel: "OutDivision"
+    externalId: 19
+    dataId: 30
+    isRequired: true
+    order: 11
+    type: EXCLUSIVE
+    sourceChoices: "No,Yes"
+    choices: "No"
+    choices: "Yes"
+    sourceDataValues: "0,1"
+    dataValues: "0"
+    dataValues: "1"
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: false
+    showAsSwitch: false
+    showLabel: true
+  }
+  dateFields {
+    label: "Start:"
+    externalLabel: "Start"
+    externalId: 5
+    dataId: 5
+    isRequired: true
+    order: 0
+    dateType: TIME
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    defaultToCurrentTime: false
+    showLabel: true
+    minuteInterval: 15
+    style: WHEEL
+  }
+  dateFields {
+    label: "Finish:"
+    externalLabel: "Finish"
+    externalId: 6
+    dataId: 6
+    isRequired: true
+    order: 4
+    dateType: TIME
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    defaultToCurrentTime: false
+    showLabel: true
+    minuteInterval: 15
+    style: WHEEL
+  }
+  listFields {
+    label: "Job No:"
+    externalLabel: "JobID"
+    externalId: 7
+    dataId: 7
+    isRequired: true
+    order: 6
+    listId: "7551817c-12be-45a4-bfbb-bd5890511036"
+    numericListId: 3368378763109816570
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Plant No:"
+    externalLabel: "AssetItemID"
+    externalId: 9
+    dataId: 9
+    isRequired: false
+    order: 8
+    listId: "39c3e4bb-9161-4c1c-adc2-c4110164d07f"
+    numericListId: -4008343120349988160
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Activity:"
+    externalLabel: "StockID"
+    externalId: 4
+    dataId: 4
+    isRequired: true
+    order: 9
+    listId: "d6703f27-33d3-4c83-b418-db43eb86ff52"
+    numericListId: -6109335321657239887
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  listFields {
+    label: "Division"
+    externalLabel: "Division"
+    externalId: 18
+    dataId: 29
+    isRequired: true
+    order: 12
+    listId: "a9e6078a-8e90-4ae2-98be-e32fcfeb185a"
+    numericListId: 4605987733267766022
+    validationType: IF_VISIBLE
+    visibility {
+      action: SHOW
+      grouping: AND
+      rule {
+        type: VALUE
+        comparison: CONTAINS
+        dataId: 30
+        valueType: INT_LIST
+        intListValue: 1
+      }
+      clearValueOnHide: false
+      resetValueOnHide: false
+    }
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  textBoxCommands {
+    label: "Notes"
+    order: 0
+    targetTextBox: 16
+    showAsButton: false
+  }
+  showSaveDraftCommand: false
+  order: 0
+}
+tags {
+  label: "Messages"
+}
+tags {
+  label: "Truck_driver"
+}
+defaultData {
+  dataId: 30
+  value: "No"
+  type: STANDARD
+}
+defaultData {
+  dataId: 13
+  value: "{Parent.Employee}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 16
+  value: "{Parent.TransDate}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 17
+  value: "{Parent.Photo}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 28
+  value: "No"
+  type: STANDARD
+}
+defaultData {
+  dataId: 26
+  value: "{Parent.StayAway}"
+  type: STANDARD
+}
+defaultData {
+  dataId: 27
+  value: "{Parent.OverNight}"
+  type: STANDARD
+}
+action {
+  type: JS_FUNCTION
+  event {
+    type: VALUE_CHANGE
+    sourceDataId: 5
+    sourceDataId: 19
+    sourceDataId: 6
+  }
+  jsFunctionName: "calculateHours"
+}
+cardId: 1
+dataId: 30
+fieldId: 19

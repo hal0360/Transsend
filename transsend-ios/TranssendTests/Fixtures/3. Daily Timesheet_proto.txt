@@ -1,0 +1,255 @@
+accountId: "77e0e2bd-ce69-4515-b099-e2f7d6267946"
+externalNumericId: 1089449496426476547
+externalId: "a925dfb8-3feb-4a9d-bac4-4e96c49deabd"
+name: "3. Daily Timesheet:"
+root: true
+externalLabel: "MMSTimeHeader"
+collectionExternalLabel: "dailyTimesheets"
+sourceSummaryTemplate: "{Employee} {TransDate}"
+longName: "(End of Day)"
+listCards {
+  childTemplateNumericId: 908526110139268663
+  childTemplateId: "12d9ebb3-8072-4925-8cf9-de3b6ba360c8"
+  name: "Timesheet Entry"
+  root: false
+  dataId: 41
+  externalLabel: "Timesheet"
+  externalId: 3
+  allowAdd: true
+  allowDelete: true
+  showSendCommand: false
+  showSaveDraftCommand: true
+  showListSelection: false
+  allowEdit: true
+  linkCommands {
+    label: "Hrs Total"
+    order: 0
+    type: CARD
+    dataId: 91
+    cardId: 5
+    validateCurrentCard: false
+    showAsButton: false
+  }
+  displayAsTable: true
+  embedable: false
+  allowValidationIgnore: true
+  order: 2
+}
+metaData {
+  dataId: 73
+  key: "metaData1"
+}
+settings {
+  advancedOptionsAllowed: true
+  autoDeleteReply: false
+  replyAllowed: false
+  resendAllowed: true
+  encryptionType: "None"
+  captureLocation: true
+  showCardsAsTabs: true
+  useLastKnownPositionForLocation: true
+  autoReply: false
+}
+formCards {
+  name: "Employee"
+  root: true
+  externalId: 4
+  showSendCommand: false
+  choiceGroupFields {
+    label: "Stay Away"
+    externalLabel: "StayAway"
+    externalId: 74
+    dataId: 83
+    isRequired: true
+    order: 12
+    type: EXCLUSIVE
+    sourceChoices: "Yes,No"
+    choices: "Yes"
+    choices: "No"
+    sourceDataValues: "1,0"
+    dataValues: "1"
+    dataValues: "0"
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  choiceGroupFields {
+    label: "Night Shift"
+    externalLabel: "OverNight"
+    externalId: 78
+    dataId: 87
+    isRequired: true
+    order: 14
+    type: EXCLUSIVE
+    sourceChoices: "Yes,No"
+    choices: "Yes"
+    choices: "No"
+    sourceDataValues: "1,0"
+    dataValues: "1"
+    dataValues: "0"
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    displayHorizontal: true
+    showAsSwitch: false
+    showLabel: true
+  }
+  dateFields {
+    label: "Work Date"
+    externalLabel: "TransDate"
+    externalId: 42
+    dataId: 43
+    isRequired: true
+    order: 16
+    dateType: DATE
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    defaultToCurrentTime: false
+    showLabel: true
+    style: DEFAULT
+  }
+  separatorFields {
+    label: "Seperator1"
+    externalId: 75
+    order: 11
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "Seperator3"
+    externalId: 77
+    order: 15
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  separatorFields {
+    label: "Seperator4"
+    externalId: 79
+    order: 17
+    webVisibility: ALWAYS_SHOWN
+    showLabel: false
+  }
+  listFields {
+    label: "Name"
+    externalLabel: "Employee"
+    externalId: 41
+    dataId: 42
+    isRequired: true
+    order: 0
+    listId: "72252443-e2d3-4aff-b7cc-e654ecd6d89e"
+    numericListId: -744243747061000654
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+    showDetailInSelection: false
+  }
+  mediaFields {
+    label: "Sign"
+    externalLabel: "Photo"
+    externalId: 43
+    dataId: 44
+    isRequired: true
+    order: 18
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    type: SIGNATURE
+    captureMessage: "Tap here to Sign"
+    showLabel: true
+    showCaptureBtn: true
+    showSelectBtn: false
+    copyOnSelect: false
+    backgroundImage: ""
+  }
+  linkCommands {
+    label: "Timesheet Entry"
+    order: 0
+    type: CARD
+    dataId: 92
+    cardId: 3
+    validateCurrentCard: false
+    showAsButton: false
+  }
+  showSaveDraftCommand: true
+  order: 1
+}
+formCards {
+  name: "Hrs Total"
+  root: false
+  externalId: 5
+  showSendCommand: true
+  textFields {
+    label: "Total Hours"
+    externalLabel: "totalHours"
+    externalId: 44
+    dataId: 45
+    isRequired: true
+    order: 0
+    type: STRING
+    validationType: ALWAYS
+    webVisibility: ALWAYS_SHOWN
+    showLabel: true
+  }
+  showSaveDraftCommand: true
+  order: 5
+}
+summaryTemplate {
+  part {
+    type: STRING
+    order: 0
+    stringPart: ""
+  }
+  part {
+    type: DATA
+    order: 1
+    dataId: 42
+  }
+  part {
+    type: STRING
+    order: 2
+    stringPart: " "
+  }
+  part {
+    type: DATA
+    order: 3
+    dataId: 43
+  }
+  part {
+    type: STRING
+    order: 4
+    stringPart: ""
+  }
+}
+tags {
+  label: "Messages"
+}
+tags {
+  label: "Truck_driver"
+}
+defaultData {
+  dataId: 83
+  value: "No"
+  type: STANDARD
+}
+defaultData {
+  dataId: 87
+  value: "No"
+  type: STANDARD
+}
+action {
+  type: JS_FUNCTION
+  event {
+    type: NAVIGATION
+    sourceDataId: 91
+    sourceCardId: 5
+  }
+  jsFunctionName: "calculateTotalHours"
+}
+cardId: 6
+dataId: 92
+fieldId: 79
+jsFunctions: "function calculateHours(msgData) {\r\n    var start = msgData.Start;\r\n    var finish = msgData.Finish;\r\n    var workBreak = msgData.TSBreak;\r\n\r\n    var data = {};\r\n    var hours = 0;\r\n    var hoursToDeduct = 0;\r\n\r\n    if (workBreak && workBreak.length > 0) {\r\n        var wb = workBreak[0];\r\n        if (wb == \'1/2\') {\r\n            hoursToDeduct = 0.5;\r\n        } else if (wb == \'1/4\') {\r\n            hoursToDeduct = 0.25;\r\n        } else if (wb == \'3/4\') {\r\n            hoursToDeduct = 0.75;\r\n        } else if (wb == \'1\') {\r\n            hoursToDeduct = 1.0;\r\n        }\r\n    }\r\n\r\n    if (start && finish) {\r\n        var time = ((finish - start) / 1000 / 60 / 60) - hoursToDeduct;\r\n\r\n        hours = Math.abs(time).toFixed(2);\r\n    }\r\n\r\n    // round to nearest 1/4 hour\r\n    //time = Math.floor(time * 4) / 4;\r\n\r\n    data[\'Hours\'] = hours.toString();\r\n\r\n    return {data: data};\r\n}\r\n\r\nfunction calculateTotalHours(messageData) {\r\n    var timesheets = messageData.Timesheet;\r\n\r\n    var data = {};\r\n\r\n    var totalHours = 0;\r\n    data[\'totalHours\'] = \'0\';\r\n    var isError = false;\r\n\r\n    if (timesheets && timesheets.length > 0) {\r\n        for (var i = 0; i < timesheets.length; i++) {\r\n            var t = timesheets[i];\r\n            //totalHours += parseFloat(calculateHours(t).data.Hours);\r\n            var h = t.Hours;\r\n            if (h) {\r\n                if (h == \"Error\") {\r\n                    isError = true;\r\n                    break;\r\n                } else {\r\n                    totalHours += parseFloat(h);\r\n                }\r\n            }\r\n        }\r\n    }\r\n    if (isError) {\r\n        data[\'totalHours\'] = \'Error\';\r\n    } else {\r\n        totalHours = totalHours.toFixed(2);\r\n        if (totalHours < 0) {\r\n            totalHours = 0;\r\n        }\r\n        data[\'totalHours\'] = totalHours.toString();\r\n    }\r\n    //java.lang.System.out.println(JSON.stringify(data));\r\n    return {data: data};\r\n}"
+apiOptions {
+  useChoiceGroupDataValues: true
+  expandListItems: false
+}
